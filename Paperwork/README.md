@@ -1,4 +1,5 @@
 # Writeup: Paperwork (Hack The Box)
+Guía de resolución de la máquina "Paperwork" de Hack The Box.
 
 * **Sistema Operativo:** Linux
 * **IP Objetivo:** `10.129.248.117`
