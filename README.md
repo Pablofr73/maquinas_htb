@@ -6,4 +6,4 @@ Directorio de guías y writeups de máquinas de Hack The Box en español.
 
 | Máquina | SO | Guía |
 | :--- | :--- | :--- |
-| **Paperwork** | Linux | [Ver guía](./Paperwork/README.md) |
+| **Paperwork** | Linux | [Ver guía](./easy/Paperwork/README.md) |
