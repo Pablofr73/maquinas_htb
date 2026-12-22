@@ -447,4 +447,3 @@ Con esto completamos la escalada de privilegios y obtenemos acceso al contenido 
 - CVE-2025-69212: https://github.com/c0gnit00/CVE-2026-69212
 - CVE-2026-27626: https://github.com/0xh7ml/CVE-2026-27626-PoC
 - OliveTin: https://github.com/OliveTin/OliveTin
-```
